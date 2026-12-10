@@ -1,5 +1,11 @@
 # mink
 
+> [!NOTE]
+> **This fork (Dhanushvarma/mink, branch `callm`) is frozen** since the CALL-M refactor of 2026-12-10. It adds
+> `ManipulabilityTask` and the self-occlusion tasks used by `callm_wbc_ik`. The robot ran commit 1110409, tagged
+> `mink-freeze-2026-12`, and callm_wbc_ik pins that commit. `main` mirrors kevinzakka/mink; unfinished branches are
+> kept as `archive/<branch>` tags. The rest of this README is upstream's.
+
 [![Build](https://img.shields.io/github/actions/workflow/status/kevinzakka/mink/ci.yml?branch=main)](https://github.com/kevinzakka/mink/actions)
 [![Coverage Status](https://coveralls.io/repos/github/kevinzakka/mink/badge.svg)](https://coveralls.io/github/kevinzakka/mink?branch=main)
 [![PyPI version](https://img.shields.io/pypi/v/mink)](https://pypi.org/project/mink/)
